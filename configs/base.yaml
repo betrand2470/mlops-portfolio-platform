@@ -1,0 +1,27 @@
+project:
+  name: mlops_portfolio_platform
+  random_seed: 42
+
+data:
+  raw_path: data/raw/Telco-Customer-Churn.csv
+  processed_path: data/processed/churn_processed.csv
+  target_column: Churn
+
+model:
+  type: random_forest
+  test_size: 0.2
+  params:
+    n_estimators: 200
+    max_depth: 8
+    min_samples_split: 5
+    random_state: 42
+
+tracking:
+  experiment_name: churn-classification
+
+artifacts:
+  model_path: artifacts/models/churn_model.joblib
+  metrics_path: artifacts/reports/metrics.json
+
+logging:
+  level: INFO

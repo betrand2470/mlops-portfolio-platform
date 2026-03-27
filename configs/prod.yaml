@@ -1,0 +1,8 @@
+extends: configs/base.yaml
+environment: prod
+model:
+  params:
+    n_estimators: 300
+    max_depth: 12
+    min_samples_split: 4
+    random_state: 42
